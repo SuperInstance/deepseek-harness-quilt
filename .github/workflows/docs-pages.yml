@@ -39,6 +39,7 @@ jobs:
     permissions:
       contents: read
       pages: read
+      id-token: write
     steps:
       # Complete history: the release scripts read tags.
       - uses: actions/checkout@v6
